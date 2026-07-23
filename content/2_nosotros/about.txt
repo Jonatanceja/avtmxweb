@@ -1,0 +1,173 @@
+Title: Nosotros
+
+----
+
+Herobadge: Nuestra historia
+
+----
+
+Heroheading: De un sueño de aventura a un legado al aire libre
+
+----
+
+Herosubheading: La historia de AVTMX.
+
+----
+
+Historiaeyebrow: El origen
+
+----
+
+Historiatitle: Todo comenzó en febrero de 2015
+
+----
+
+Historiatext: Todo comenzó con una premisa simple y honesta: divertirse en el camino, caminar y descubrir rincones llenos de encanto en nuestro estado. En aquel momento, Omar Ceja "Panzer", junto a Gaby Luévano, conformaron un corporativo llamado "Contacto Natural" que albergaba distintas marcas, entre ellas "AVENTÚRATE". Con el paso del tiempo, el proyecto evolucionó y tomó el carácter, la fuerza y la identidad con la que hoy se le conoce: AVTMX, consolidándose bajo la visión y liderazgo único de su fundador, Panzer.
+
+----
+
+Historiaimage: - file://z2ndlepsxzlsyubc
+
+----
+
+Trayectoriatitle: La trayectoria
+
+----
+
+Trayectoriaintro: Lo que empezó como el deseo de explorar nuevos horizontes se convirtió en una historia de conquistas y reconexión.
+
+----
+
+Trayectoria:
+
+- 
+  icon: mountain
+  title: Altas cumbres
+  description: >
+    Hemos coronado todas las altas montañas
+    de nuestro México.
+- 
+  icon: route
+  title: Grandes travesías
+  description: >
+    Recorrimos las rutas más icónicas del
+    país, destacando la emblemática Ruta
+    del Peregrino en nuestro estado.
+- 
+  icon: zap
+  title: Adrenalina pura
+  description: >
+    Navegamos los rápidos de la Huasteca
+    Potosina, descendimos paredes
+    gigantescas y ascendimos la vía ferrata
+    de Mineral del Chico.
+- 
+  icon: leaf
+  title: Turismo biocultural
+  description: >
+    Desarrollamos un vasto catálogo de
+    experiencias auténticas en Jalisco,
+    trabajando de la mano de productores
+    locales, artesanos, guías, autoridades
+    y personajes llenos de vida que le dan
+    alma a cada rincón para darle vida al
+    "Otro Jalisco".
+
+----
+
+Somoshoytitle: Lo que somos hoy
+
+----
+
+Somoshoystats:
+
+- 
+  value: "+11"
+  label: Años de trayectoria
+- 
+  value: ~900
+  label: Excursiones realizadas
+
+----
+
+Somoshoytext: Con más de 11 años de trayectoria y casi 900 excursiones realizadas a julio de 2026, AVTMX está más viva y entusiasmada que nunca. Nos hemos transformado en un referente del turismo de naturaleza y aventura, pero nuestra esencia sigue siendo la misma: generar experiencias de vida al aire libre que te reconecten con lo verdaderamente importante, contigo mismo y con la inmensa riqueza de nuestro México.
+
+----
+
+Somoshoyquote: El viaje continúa, y lo mejor siempre está en el siguiente paso.
+
+----
+
+Testimoniostitle: Voces de la horda AVTMX
+
+----
+
+Testimonios:
+
+- 
+  quote: >
+    Todas las excursiones que he participado
+    con AVTMX han sido una increible
+    experiencia. Los guias son muy
+    profesionales, amables y pacientes en
+    todo momento. Sin dudarlo volveria a
+    salir con ellos!
+  author: Cecilia Macias
+- 
+  quote: >
+    Grandes experiencias para los amantes de
+    la naturaleza. Todo se lleva con mucho
+    cuidado por los guías y hacen que
+    disfrutemos todos aunque no tengas
+    experiencia en caminatas. Siempre vas
+    segur@ y bien cuidad@. Super
+    recomendable.
+  author: 'Sandy Lopez '
+- 
+  quote: 'Son un grupo muy buena onda, y cuidan mucho a sus clientes, y tratan de que los viajes sean excelentes, 100% recomendados y nunca dejan a nadie atras'
+  author: Hugo Gomez
+- 
+  quote: >
+    Súper profesional y conscientes!! La
+    verdad aparte de tener una experiencia
+    maravillosa con la naturaleza la tienes
+    con las personas que te guían en esta
+    aventura!! Súper súper recomendable!!
+    Muchas Gracias Omar a ti y a todo tú
+    equipo.
+  author: 'Nierica Dos Mundos '
+- 
+  quote: 'Una experiencia en la montaña a la Cristina en Ajijic padrísima el grupo Super chido todo Super amables y respetuosos los guías muy apoyadores la verdad me encantó ir con ellos lo recomiendo al 100%'
+  author: Julieta Ramirez
+- 
+  quote: >
+    Un grupo profesional, respetuoso y con
+    una calidad humana única. Salir con
+    ellos es estar segura de que todo irá
+    bien y que me llevarán a los mejores
+    lugares.
+  author: Irma Angélica Bañuelos
+
+----
+
+Ctatitle: ¿Listo para tu próxima ruta?
+
+----
+
+Ctalabel: Ver experiencias
+
+----
+
+Seotitle: La historia de AVTMX
+
+----
+
+Seodescription: Más de 11 años y casi 900 excursiones creando experiencias de naturaleza y aventura en México. Conoce la historia de AVTMX.
+
+----
+
+Seoimage: - file://xys5rbkiohp7mhge
+
+----
+
+Uuid: avtmxnosotros0001

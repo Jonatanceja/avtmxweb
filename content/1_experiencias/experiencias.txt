@@ -1,0 +1,21 @@
+Title: Experiencias
+
+----
+
+Herobadge: Experiencias
+
+----
+
+Heroheading: Elige tu ruta
+
+----
+
+Herosubheading: 6 rutas de naturaleza y aventura por Jalisco — de la sierra al centro de la ciudad. Encuentra la que va con tu grupo.
+
+----
+
+Listadotitle: Todas las experiencias
+
+----
+
+Uuid: avtmxexperiencias01

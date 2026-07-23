@@ -1,0 +1,5 @@
+Uuid: osostdamqvg3v301
+
+----
+
+Template: image

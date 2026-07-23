@@ -1,0 +1,5 @@
+Uuid: amram8kjslgrqfha
+
+----
+
+Template: image

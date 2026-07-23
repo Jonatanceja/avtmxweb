@@ -1,0 +1,58 @@
+title: Experiencias
+
+tabs:
+  # ─────────────────────────────  EXPERIENCIAS  ─────────────────────────────
+  experiencias:
+    label: Experiencias
+    icon: hiking
+    sections:
+      experiencias:
+        headline: Experiencias
+        type: pages
+        template: experiencia
+        create: experiencia
+        image:
+          query: page.cover.toFile
+
+  # ────────────────────────────────  PÁGINA  ────────────────────────────────
+  pagina:
+    label: Página
+    icon: text
+    fields:
+      heroBadge:
+        label: Badge
+        type: text
+        placeholder: Experiencias
+      heroHeading:
+        label: Título
+        type: text
+      heroSubheading:
+        label: Subtítulo
+        type: textarea
+        size: small
+      listadoTitle:
+        label: Título del listado
+        type: text
+        placeholder: Elige tu ruta
+
+  # ─────────────────────────────────  SEO  ─────────────────────────────────
+  seo:
+    label: SEO
+    icon: search
+    fields:
+      seoTitle:
+        label: Título SEO
+        type: text
+      seoDescription:
+        label: Meta descripción
+        type: textarea
+        size: small
+        maxlength: 160
+      seoImage:
+        label: Imagen para compartir (Open Graph)
+        type: files
+        max: 1
+        query: page.images
+        help: Recomendado 1200×630 px. Si se deja vacío se usa la imagen por defecto del sitio.
+        uploads:
+          template: image

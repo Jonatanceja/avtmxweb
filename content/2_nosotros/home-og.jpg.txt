@@ -1,0 +1,5 @@
+Uuid: xys5rbkiohp7mhge
+
+----
+
+Template: image

@@ -1,0 +1,104 @@
+Title: Sierra Occidental
+
+----
+
+Actividad: Trekking Multidía + Experiencias Bioculturales
+
+----
+
+Subtitulo: Trekking Multidía + Experiencias Bioculturales
+
+----
+
+Resumen: Cañones, bosque de niebla y noches de campamento en una de las sierras más vírgenes de Jalisco.
+
+----
+
+Cover: - file://urh9xi5on467yinm
+
+----
+
+Heroimage: - file://urh9xi5on467yinm
+
+----
+
+Intro:
+
+En la Sierra Occidental de Jalisco, donde el aroma a pino se mezcla con el humo de las tabernas tradicionales, se esconde una de las travesías bioculturales más fascinantes de México. Esta región, resguardada por "La Esmeralda de la Sierra", resguarda un corredor único que entrelaza la historia viva de cuatro municipios hermanos: Mixtlán, Mascota, Talpa de Allende y San Sebastián del Oeste.
+
+Esta experiencia es una inmersión activa a través de senderos arrieros y antiguos caminos de peregrinaje que desafían el cuerpo y reconectan el espíritu. A cada paso, el caminante descubre la profunda riqueza cultural de sus Pueblos Mágicos y señoriales, cuyas calles empedradas, templos históricos y fachadas de adobe relatan siglos de bonanza minera.
+
+El hilo conductor de esta aventura es el sabor de la tierra: la Raicilla. Este "Vino del Cerro" es el reflejo líquido de un ecosistema indómito. Al recorrer estas tierras bajo los principios de un turismo consciente, rural y comunitario, el viajero se convierte en aliado de las comunidades locales, salvaguardando sus tradiciones y honrando el entorno natural que le da vida a la verdadera esencia de Jalisco.
+
+----
+
+Incluye: A través de nuestro aliado estratégico Más Mascota, tenemos armada una serie de experiencias totalmente personalizables. Contamos con la aventura en bici de montaña, una caminata en la "Esmeralda de la Sierra" de 1, 2 o 3 días, o una cabalgata; además de experiencias complementarias: recorrido de petrograbados, experiencia de la miel, recorrido por el pueblo, visita a la presa, y todo lo relacionado con la Raicilla — cata profesional, jima en campo y visita a distintas tabernas.
+
+----
+
+Recorrido: Recorrido de senderismo "de punto a punto" de turismo rural y comunitario, cruzando bosques de pino-encino y uniendo 5 ranchitos mágicos en un solo trayecto — con alimentos en casas de familias locales que nos abren sus puertas y cocinan con mucho amor.
+
+----
+
+Ficha:
+
+- 
+  label: Municipio
+  value: Mascota, Jalisco
+- 
+  label: Distancia "Ruta Esmeralda"
+  value: 19 km
+- 
+  label: Nivel técnico
+  value: 2 de 5
+- 
+  label: Esfuerzo percibido
+  value: 3 de 5
+- 
+  label: Desnivel acumulado
+  value: D+183 / D-730
+- 
+  label: Tiempo del recorrido
+  value: 9 horas
+- 
+  label: Duración
+  value: 1, 2 o 4 días
+- 
+  label: Precio
+  value: Desde $4,500
+- 
+  label: Complementos
+  value: >
+    Raicilla, petroglifos, miel, huerto,
+    presa
+
+----
+
+Galeria:
+
+- file://urh9xi5on467yinm
+- file://9cj52gck1sqdgjga
+- file://osostdamqvg3v301
+- file://gpc98ccyuzjpxbk8
+- file://stukyps0r9xmeb06
+- file://1xkikpux7va3ogkd
+- file://qzu2cipxhofmgv0y
+- file://ippchdqidigokwot
+- file://i8qtcstfrxh2zvsf
+- file://vdrp8f6kn9wyzel1
+
+----
+
+Seotitle: A través de nuestro aliado estratégico Más Mascota, tenemos armada una serie de experiencias totalmente personalizables.
+
+----
+
+Seodescription: Recorrido de senderismo "de punto a punto" de turismo rural y comunitario, cruzando bosques de pino-encino y uniendo 5 ranchitos mágicos en un solo trayecto
+
+----
+
+Seoimage: - file://1xgndt0ekudrximf
+
+----
+
+Uuid: avtmxexp01sierraocc

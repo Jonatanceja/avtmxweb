@@ -1,0 +1,243 @@
+@import 'tailwindcss';
+
+@plugin "@tailwindcss/typography";
+@source "../../site/templates";
+@source "../../site/snippets";
+
+/* Dark mode is driven by a `.dark` class on <html> (toggle + system default). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+    --font-display: 'Bowlby One', ui-sans-serif, system-ui, sans-serif;
+
+    /* Brand accents — identical in both themes */
+    --color-brand: #e94ecb;
+    --color-brand-2: #8b3bff;
+
+    /* Themeable tokens (defaults = light theme) */
+    --color-bg: #faf7fb;
+    --color-surface: #ffffff;
+    --color-surface-2: rgba(13, 5, 18, 0.03);
+    --color-line: rgba(13, 5, 18, 0.1);
+    --color-ink: #17071f;
+    --color-muted: #5b4b66;
+    --color-dropdown: #ffffff;
+}
+
+/* Dark theme overrides — these cascade into every themed utility. */
+:root.dark {
+    --color-bg: #0d0512;
+    --color-surface: rgba(255, 255, 255, 0.03);
+    --color-surface-2: rgba(255, 255, 255, 0.04);
+    --color-line: rgba(255, 255, 255, 0.08);
+    --color-ink: #ffffff;
+    --color-muted: rgba(255, 255, 255, 0.65);
+    --color-dropdown: #170a24;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-bg);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+@layer components {
+    /* Display headings — Bowlby One, always uppercase */
+    .font-display {
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    /* Magenta → purple text gradient (used for headlines & logo) */
+    .text-gradient {
+        background: linear-gradient(90deg, var(--color-brand), var(--color-brand-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .text-gradient-hero {
+        background: linear-gradient(100deg, var(--color-ink) 30%, var(--color-brand) 75%, var(--color-brand-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    /* Same headline over a dark hero image — always starts white. */
+    .text-gradient-hero-light {
+        background: linear-gradient(100deg, #fff 30%, var(--color-brand) 75%, var(--color-brand-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    /* Solid brand gradient background — buttons, pills, dots */
+    .bg-brand-gradient {
+        background: linear-gradient(90deg, var(--color-brand), var(--color-brand-2));
+    }
+
+    /* Primary CTA button */
+    .btn-brand {
+        display: inline-block;
+        background: linear-gradient(90deg, var(--color-brand), var(--color-brand-2));
+        color: #fff;
+        font-weight: 800;
+        border-radius: 100px;
+        box-shadow: 0 0 40px rgba(233, 78, 203, 0.4);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-brand:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 55px rgba(233, 78, 203, 0.55);
+    }
+
+    .btn-outline {
+        display: inline-block;
+        border: 1px solid var(--color-line);
+        color: var(--color-ink);
+        font-weight: 700;
+        border-radius: 100px;
+        transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-outline:hover {
+        border-color: var(--color-brand);
+        transform: translateY(-2px);
+    }
+
+    /* Faint grid overlay for hero backgrounds */
+    .bg-grid {
+        background-image:
+            linear-gradient(var(--color-line) 1px, transparent 1px),
+            linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+        background-size: 56px 56px;
+    }
+
+    /* Card surface */
+    .card {
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-line);
+        border-radius: 16px;
+    }
+}
+
+/* Reveal-on-scroll base state (GSAP sets the final state) */
+@media (prefers-reduced-motion: no-preference) {
+    .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+}
+
+/* ───────────────────────  THEME TOGGLE ICONS  ─────────────────────── */
+/* Show only the icon matching the active preference (system/light/dark). */
+.theme-ico {
+    display: none;
+}
+:root[data-theme-pref='system'] .theme-ico-system,
+:root[data-theme-pref='light'] .theme-ico-light,
+:root[data-theme-pref='dark'] .theme-ico-dark {
+    display: block;
+}
+/* Fallback before JS/attribute is set: assume system. */
+:root:not([data-theme-pref]) .theme-ico-system {
+    display: block;
+}
+
+/* ─────────────────────────────  LIGHTBOX  ───────────────────────────── */
+.avtmx-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(1rem, 4vw, 4rem);
+    background: rgba(5, 2, 8, 0.93);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+}
+
+.avtmx-lightbox.is-open {
+    display: flex;
+}
+
+.avtmx-lightbox .lb-figure {
+    margin: 0;
+    display: flex;
+    max-width: 92vw;
+    max-height: 86vh;
+}
+
+.avtmx-lightbox .lb-img {
+    max-width: 92vw;
+    max-height: 86vh;
+    width: auto;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+}
+
+.avtmx-lightbox button {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 100px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    line-height: 1;
+}
+
+.avtmx-lightbox button:hover {
+    background: rgba(233, 78, 203, 0.25);
+    border-color: var(--color-brand);
+}
+
+.avtmx-lightbox .lb-close {
+    top: max(1rem, 3vh);
+    right: max(1rem, 3vw);
+    width: 44px;
+    height: 44px;
+    font-size: 26px;
+}
+
+.avtmx-lightbox .lb-prev,
+.avtmx-lightbox .lb-next {
+    top: 50%;
+    transform: translateY(-50%);
+    width: 52px;
+    height: 52px;
+    font-size: 30px;
+}
+
+.avtmx-lightbox .lb-prev {
+    left: max(0.75rem, 2vw);
+}
+
+.avtmx-lightbox .lb-next {
+    right: max(0.75rem, 2vw);
+}
+
+.avtmx-lightbox .lb-counter {
+    position: absolute;
+    bottom: max(1rem, 3vh);
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.7);
+}

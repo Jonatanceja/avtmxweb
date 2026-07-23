@@ -1,0 +1,5 @@
+Uuid: pj1gxz3dgkda4idu
+
+----
+
+Template: image

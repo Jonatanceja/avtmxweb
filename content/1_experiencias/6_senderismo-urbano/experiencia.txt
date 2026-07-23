@@ -1,0 +1,112 @@
+Title: Senderismo Urbano
+
+----
+
+Actividad: Caminata por la ciudad de Guadalajara, Zapopan o Tlaquepaque
+
+----
+
+Subtitulo: Caminata por la ciudad de Guadalajara, Zapopan o Tlaquepaque
+
+----
+
+Resumen: Caminar la ciudad transforma al peatón de un simple transéunte a un observador activo.
+
+----
+
+Cover: - file://ekivmwg3bschjtul
+
+----
+
+Heroimage: - file://ekivmwg3bschjtul
+
+----
+
+Intro:
+
+Caminar la ciudad transforma al peatón de un simple transéunte a un observador activo.
+En Guadalajara, Zapopan y Tlaquepaque, caminar por sus calles nos permite apreciar la yuxtaposición de épocas: desde las fachadas coloniales y decimonónicas hasta las joyas del movimiento moderno y la arquitectura contemporánea.
+Además de su valor cultural, promueven la apropiación del espacio público, el comercio local y la identidad comunitaria.
+Museos, Templo, Plazas, Cantinas, Estatuas, Callejones y Calles son parte de nuestra red de historia viva.
+
+----
+
+Incluye:
+
+Organizamos tu recorrido por cualqueira de las ciudades y municipios de la metrópoli.
+
+Caminatas guíadas por la historia de su fundación con mezclas de museos importantes o ¿Por qué no un recorrido de cantinas? te gusta la gastronomía, armaremos una caminata donde puedas ir probando las delicias culinarias de nuestro estado mientras revives pasajes hitóricos de nuestra historia.
+
+EL recorrido puede ser tan corto o extenso (incluyendo un par de días o más) para cubrir la curiosidad de nuestro grupo.
+
+----
+
+Recorrido: Caminata por la ciudad, con énfasis en: Historia, museos, edificios y gastronomía.
+
+----
+
+Ficha:
+
+- 
+  label: Municipios
+  value: Guadalajara, Zapopan, Tlaquepaque
+- 
+  label: Distancia "Senderismo Urbano"
+  value: Variable
+- 
+  label: Nivel Técnico de la ruta
+  value: 0 de 5
+- 
+  label: Nivel de esfuerzo percibido
+  value: 1 de 5
+- 
+  label: Tiempo del recorrido Completo
+  value: Desde 3 horas
+- 
+  label: Precio
+  value: Desde $ 400
+- 
+  label: Duración
+  value: 1 o varios días
+- 
+  label: Complementos
+  value: Cantinas, Restaurantes, Lucha Libre
+
+----
+
+Galeria:
+
+- file://4bpo0zdtvlohmupk
+- file://mz6buxtsefimfv5y
+- file://5ov27yntoqw0nq9g
+- file://ekivmwg3bschjtul
+- file://fkt58ti7d53zkdmv
+- file://5zgktixsqmkbruk6
+- file://fkwldfzrudoegslh
+- file://ysokgtdpygny8axo
+- file://kvkizulzopmtgqaz
+- file://sngjwcyquapwhj0i
+- file://r8sn6xzw4xxbzbci
+- file://amdpnpqvnuijzgq7
+- file://vte7b8xm2lxb2v9f
+- file://ze0kwqkf9lrdcn8m
+- file://4usmm0jjgdqqfrjx
+- file://xnx8sveiru63zxxc
+- file://isb7zoqbpko8km3v
+- file://5svcsnrxyiz7frgv
+
+----
+
+Seotitle: Organizamos tu recorrido por cualqueira de las ciudades y municipios de la metrópoli.
+
+----
+
+Seodescription: Caminatas guíadas por la historia de su fundación con mezclas de museos importantes o ¿Por qué no un recorrido de cantinas?
+
+----
+
+Seoimage: - file://1ybu9drelxobmzhn
+
+----
+
+Uuid: avtmxexp06custom001

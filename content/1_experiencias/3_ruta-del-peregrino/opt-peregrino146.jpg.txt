@@ -1,0 +1,5 @@
+Uuid: tu9s5sdtslqpemaq
+
+----
+
+Template: image

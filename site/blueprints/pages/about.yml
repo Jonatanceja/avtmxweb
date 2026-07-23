@@ -1,0 +1,177 @@
+title: Nosotros
+
+tabs:
+  # ────────────────────────────────  HERO  ────────────────────────────────
+  hero:
+    label: Hero
+    icon: bolt
+    fields:
+      heroBadge:
+        label: Badge
+        type: text
+        placeholder: Nosotros
+      heroHeading:
+        label: Título
+        type: textarea
+        buttons: false
+        size: small
+      heroSubheading:
+        label: Subtítulo
+        type: textarea
+        size: small
+
+  # ──────────────────────────────  HISTORIA  ──────────────────────────────
+  historia:
+    label: Historia
+    icon: book
+    columns:
+      main:
+        width: 2/3
+        fields:
+          historiaEyebrow:
+            label: Antetítulo
+            type: text
+            placeholder: Nuestra historia
+          historiaTitle:
+            label: Título
+            type: text
+          historiaText:
+            label: Texto
+            type: textarea
+      sidebar:
+        width: 1/3
+        fields:
+          historiaImage:
+            label: Imagen
+            type: files
+            max: 1
+            query: page.images
+            uploads:
+              template: image
+
+  # ─────────────────────────────  TRAYECTORIA  ─────────────────────────────
+  trayectoria:
+    label: Trayectoria
+    icon: hiking
+    fields:
+      trayectoriaTitle:
+        label: Título
+        type: text
+        placeholder: La trayectoria
+      trayectoriaIntro:
+        label: Introducción
+        type: textarea
+        size: small
+      trayectoria:
+        label: Logros / categorías
+        type: structure
+        fields:
+          icon:
+            label: Icono
+            type: select
+            default: mountain
+            width: 1/3
+            options:
+              mountain: Montaña / cumbre
+              route: Ruta / camino
+              waves: Agua / rápidos
+              leaf: Naturaleza / hoja
+              compass: Brújula
+              zap: Adrenalina / rayo
+              flag: Bandera / meta
+              star: Estrella
+              tent: Campamento
+              binoculars: Avistamiento
+          title:
+            label: Título
+            type: text
+            width: 2/3
+          description:
+            label: Descripción
+            type: textarea
+            size: small
+
+  # ──────────────────────────────  SOMOS HOY  ──────────────────────────────
+  somoshoy:
+    label: Lo que somos hoy
+    icon: star
+    fields:
+      somosHoyTitle:
+        label: Título
+        type: text
+        placeholder: Lo que somos hoy
+      somosHoyStats:
+        label: Cifras
+        type: structure
+        fields:
+          value:
+            label: Valor
+            type: text
+            width: 1/2
+          label:
+            label: Etiqueta
+            type: text
+            width: 1/2
+      somosHoyText:
+        label: Texto
+        type: textarea
+      somosHoyQuote:
+        label: Frase destacada
+        type: text
+
+  # ─────────────────────────────  TESTIMONIOS  ─────────────────────────────
+  testimonios:
+    label: Testimonios
+    icon: quote
+    fields:
+      testimoniosTitle:
+        label: Título
+        type: text
+        placeholder: Voces de la tribu AVTMX
+      testimonios:
+        label: Testimonios
+        type: structure
+        fields:
+          quote:
+            label: Cita
+            type: textarea
+            size: small
+          author:
+            label: Autor
+            type: text
+
+  # ─────────────────────────────────  CTA  ─────────────────────────────────
+  cta:
+    label: CTA
+    icon: megaphone
+    fields:
+      ctaTitle:
+        label: Título
+        type: text
+        placeholder: ¿Listo para tu próxima ruta?
+      ctaLabel:
+        label: Texto del botón
+        type: text
+        placeholder: Ver experiencias
+
+  # ─────────────────────────────────  SEO  ─────────────────────────────────
+  seo:
+    label: SEO
+    icon: search
+    fields:
+      seoTitle:
+        label: Título SEO
+        type: text
+      seoDescription:
+        label: Meta descripción
+        type: textarea
+        size: small
+        maxlength: 160
+      seoImage:
+        label: Imagen para compartir (Open Graph)
+        type: files
+        max: 1
+        query: page.images
+        help: Recomendado 1200×630 px. Si se deja vacío se usa el hero o la imagen por defecto del sitio.
+        uploads:
+          template: image

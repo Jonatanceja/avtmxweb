@@ -1,0 +1,5 @@
+Uuid: vdrp8f6kn9wyzel1
+
+----
+
+Template: image

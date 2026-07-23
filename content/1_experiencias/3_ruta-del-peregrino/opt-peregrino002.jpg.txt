@@ -1,0 +1,5 @@
+Uuid: 7b9lnu9cuxquicdl
+
+----
+
+Template: image

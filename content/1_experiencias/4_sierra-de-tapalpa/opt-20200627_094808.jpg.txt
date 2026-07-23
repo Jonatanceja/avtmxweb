@@ -1,0 +1,5 @@
+Uuid: wr2bdwja8mbab62e
+
+----
+
+Template: image

@@ -1,0 +1,5 @@
+Uuid: ejyeaazyagtfp73x
+
+----
+
+Template: image

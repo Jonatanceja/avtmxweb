@@ -1,0 +1,5 @@
+Uuid: hs99jxswhngq84fi
+
+----
+
+Template: image

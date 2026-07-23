@@ -1,0 +1,5 @@
+Uuid: ggbeyx9e35vtgwlk
+
+----
+
+Template: image

@@ -1,0 +1,5 @@
+Uuid: hapwfgunp7opo31x
+
+----
+
+Template: image

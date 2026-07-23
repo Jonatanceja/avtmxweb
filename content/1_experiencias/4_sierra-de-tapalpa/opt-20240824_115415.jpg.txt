@@ -1,0 +1,5 @@
+Uuid: kqlwdvc3xzqo9n0t
+
+----
+
+Template: image

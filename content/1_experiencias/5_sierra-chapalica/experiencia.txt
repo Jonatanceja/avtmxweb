@@ -1,0 +1,112 @@
+Title: Sierra Chapálica
+
+----
+
+Actividad: Descubre Sierra Chapálica
+
+----
+
+Subtitulo: Descubre Sierra Chapálica
+
+----
+
+Resumen: La imponente Sierra Chapálica y su inseparable espejo de agua, el mítico Mar Chapálico conforman una de las regiones bioculturales sorprendentes de Jalisco.
+
+----
+
+Cover: - file://9vipcdoype3lyxkh
+
+----
+
+Heroimage: - file://ogxhxkzdintzxchn
+
+----
+
+Intro:
+
+La imponente Sierra Chapálica y su inseparable espejo de agua, el mítico "MAR CHAPÁLICO", conforman una de las regiones bioculturales más ricas y sorprendentes de Jalisco.
+
+Esta cuenca no solo destaca por su microclima templado —reconocido internacionalmente—, sino por la espectacular convergencia de montañas protectoras, pueblos cargados de arte y una emergente cultura vitivinícola que está transformando el panorama del estado.
+
+----
+
+Incluye: Senderismo, Observación de Aves, Campamento, Gastronomía, Historia y Zona Vinícola.
+
+----
+
+Recorrido: Senderismo + Actividad complementaria.
+
+----
+
+Ficha:
+
+- 
+  label: Municipios
+  value: >
+    Ajijic, Mezcala, Jocotepec, San Luis
+    Soyatlán
+- 
+  label: Distancia "Senderismo de Montaña"
+  value: Variable
+- 
+  label: Nivel Técnico de la ruta
+  value: 2 de 5
+- 
+  label: Nivel de esfuerzo percibido
+  value: Desde 2.5 de 5
+- 
+  label: Desnivel acumulado
+  value: Desde 600 metros positivos
+- 
+  label: Tiempo del recorrido Completo
+  value: Desde 4 horas
+- 
+  label: Precio
+  value: Desde $ 500
+- 
+  label: 'Duración '
+  value: '4 - 8 horas'
+- 
+  label: Complementos
+  value: >
+    Recorrido en Lago Chapala, Pinturas
+    Rupestres, Gastronomía, Tour Viñedos
+
+----
+
+Galeria:
+
+- file://jehpsobtmchv6mwd
+- file://ogxhxkzdintzxchn
+- file://dv4jxik4xixyuq8c
+- file://ojugtnk93cfkrqf6
+- file://mkqnxgxylhkydigm
+- file://mcrreiogfofbziaw
+- file://vrgtx0xdrr4fjnaj
+- file://52lcztljckux0ksg
+- file://upjzthzbsjeipuwx
+- file://id31fyjhhrc0cftk
+- file://9vipcdoype3lyxkh
+- file://tbuezoe2nfia3lfa
+- file://uqbh8nozpyhekvkd
+- file://ck5fkzki1akuqlhl
+- file://vvafeaexytzrhixe
+- file://iemiuh27v5t2cxfl
+- file://mwps7w0gw90lvlxt
+- file://od69hapmvmwskcys
+
+----
+
+Seotitle: Senderismo, Observación de Aves, Campamento, Gastronomía, Historia y Zona Vinícola.
+
+----
+
+Seodescription: La imponente Sierra Chapálica y su inseparable espejo de agua, el mítico "MAR CHAPÁLICO", conforman una de las regiones bioculturales más ricas de Jalisco.
+
+----
+
+Seoimage: - file://hz714skpj07in5r6
+
+----
+
+Uuid: rpwtrxfsp28vwc6x

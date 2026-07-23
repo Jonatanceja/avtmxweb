@@ -1,0 +1,5 @@
+Uuid: isb7zoqbpko8km3v
+
+----
+
+Template: image

@@ -1,0 +1,5 @@
+Uuid: ck5fkzki1akuqlhl
+
+----
+
+Template: image

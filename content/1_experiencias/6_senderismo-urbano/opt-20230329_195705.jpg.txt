@@ -1,0 +1,5 @@
+Uuid: mz6buxtsefimfv5y
+
+----
+
+Template: image

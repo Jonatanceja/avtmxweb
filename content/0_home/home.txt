@@ -1,0 +1,152 @@
+Title: Inicio
+
+----
+
+Herobadge: MODO AVENTURA · JALISCO
+
+----
+
+Heroheading:
+
+Camina. 
+Siente.
+Conecta.
+
+----
+
+Herosubheading: 6 rutas de adrenalina controlada por Jalisco. Sierra, ciudad y peregrinaje — diseñadas para grupos que no le tienen miedo a moverse.
+
+----
+
+Heroprimarylabel: Reserva por WhatsApp
+
+----
+
+Herosecondarylabel: Ver experiencias
+
+----
+
+Heroimage: 
+
+----
+
+Introeyebrow: Quiénes somos
+
+----
+
+Introtitle: Guías locales, rutas reales
+
+----
+
+Introtext: Somos un equipo de guías con amplia experiencia en actividades outdoor y turismo rural y comunitario de Jalisco que diseña experiencias de naturaleza y aventura para todo tipo de grupo — desde familias hasta empresas. Cada ruta combina seguridad, paisaje y comunidad local.
+
+----
+
+Experienciastitle: Elige tu ruta
+
+----
+
+Experiencias: 
+
+----
+
+Galeriatitle: Galería
+
+----
+
+Galeria: 
+
+----
+
+Testimoniostitle: Voces de la horda AVTMX
+
+----
+
+Testimonios:
+
+- 
+  quote: 'Me encantó la ruta que hice el pasado sábado .. hike river.. fue mi primer ruta con esta agencia y me encanto; me apoyaron en todo momento y resolvieron dudas, y su forma de guiar e interactuar  fue increíble.. gracias y los recomiendo  100%'
+  author: Martínez Verito
+- 
+  quote: 'Las experiencias en senderos y montañas que he vivido con AVTMX han sido de lo mejor!! Desde senderos y ranchitos mágicos en medio de la sierra, hasta la cima de México en el Pico de Orizaba!  Siempre con guías excelentes, cuyo profesionalismo, empatía y experiencia hacen que las experiencias se disfruten más. Totalmente Recomendado!!!'
+  author: Alejandro Mercado Guzmán
+- 
+  quote: 'Excelentes guías. Siempre puntuales y amables en todo momento. Las rutas muy bien cuidadas y  están pendientes; pero dejando espacio suficiente para disfrutar la libertad de admirar el paisaje y motivándonos a superar limitaciones'
+  author: Morena Rodriguez
+- 
+  quote: 'Llevo ya varios años saliendo con AVTMX y si estás buscando hacer senderismo definitivamente ellos son la mejor opción!! Desde mi primera caminata me sentí súper segura y cuidada por su staff, te ayudan a elegir tu equipo para que no gastes de más o elijas cosas que puedan no servir, te ayudan con cualquier duda que tengas siempre con la mejor actitud!  En sus grupos encontrarás compañeros de caminata que se vuelven grandes amigos!  Además siempre están buscando nuevas rutas por conocer! Súper recomendable ir con ellos!'
+  author: MariSol Ramirez
+- 
+  quote: 'Este fin de semana fuimos al cañón un grupo de amigos y yo, la experiencia fue muy buena, en todo momento nos orientaron, siempre estuvieron junto a nosotros. Un plus es que cuidan muchísimo el medio ambiente, se preocupan por la basura que se podría generar y vaya que no todo mundo tiene esa conciencia ambiental. Además la comida estuvo riquísima. Los recomiendo al 100% definitivamente volvemos a viajar con ellos.'
+  author: Ingrid Aguirre
+- 
+  quote: |
+    AVTMX es conectar con la naturaleza, con el otro que camina a tu lado y contigo mismo, AVTMX es vencer tus miedos, traspasar tus límites y fijarte metas y retos antes no imaginabas.
+    AVTMX es tu mejor opción para experimentar recorridos increíbles, con la garantía y profesionalidad de un super staff, entregado y profesional!
+    No pierdas oportunidad de participar con AVTMX.
+  author: Marjorie Jean Francois
+
+----
+
+Distincionestitle: Distinciones
+
+----
+
+Distinciones:
+
+- 
+  name: Amtave Jalisco
+  description: ""
+  logo:
+    - file://knsqkcgfnc8be11r
+- 
+  name: Calidad en Atención al Turista
+  description: ""
+  logo:
+    - file://tazez4r2glxdttch
+- 
+  name: Turismo de Naturaleza Zapopán
+  description: ""
+  logo:
+    - file://5zyeyesquwyefdxs
+- 
+  name: Espacio Inclusivo Zapopán
+  description: ""
+  logo:
+    - file://e5btlbrhpxpqytmq
+- 
+  name: Somos 26
+  description: ""
+  logo:
+    - file://q6lph15aqxwthr80
+- 
+  name: >
+    Cluster de Turismo de Naturaleza de
+    Jalisco
+  description: ""
+  logo:
+    - file://nsyuzce0v23gtk4t
+
+----
+
+Sociostitle: 
+
+----
+
+Socios: 
+
+----
+
+Seotitle: Somos un equipo de guías certificados de Jalisco que diseña experiencias de naturaleza y aventura para todo tipo de grupo.
+
+----
+
+Seodescription: Tours de naturaleza y aventura en Jalisco. 6 rutas de senderismo, sierra y peregrinaje para familias, aventureros y empresas.
+
+----
+
+Seoimage: - file://ubdw9rgw4ibyw3h8
+
+----
+
+Uuid: sm3xEhovFJsimsbQ

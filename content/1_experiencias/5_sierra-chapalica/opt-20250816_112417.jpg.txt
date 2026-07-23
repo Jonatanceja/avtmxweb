@@ -1,0 +1,5 @@
+Uuid: 52lcztljckux0ksg
+
+----
+
+Template: image

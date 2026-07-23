@@ -1,0 +1,193 @@
+title: Inicio
+num: 0
+options:
+  changeSlug: false
+  delete: false
+
+tabs:
+  # ────────────────────────────────  HERO  ────────────────────────────────
+  hero:
+    label: Hero
+    icon: bolt
+    columns:
+      main:
+        width: 2/3
+        fields:
+          heroBadge:
+            label: Badge
+            type: text
+            placeholder: MODO AVENTURA · JALISCO
+          heroHeading:
+            label: Título
+            type: textarea
+            buttons: false
+            size: small
+            help: Usa saltos de línea para controlar los renglones.
+          heroSubheading:
+            label: Subtítulo
+            type: textarea
+            size: small
+          heroPrimaryLabel:
+            label: Botón principal (→ WhatsApp)
+            type: text
+            width: 1/2
+            placeholder: Reserva por WhatsApp
+          heroSecondaryLabel:
+            label: Botón secundario (→ Experiencias)
+            type: text
+            width: 1/2
+            placeholder: Ver experiencias
+      sidebar:
+        width: 1/3
+        fields:
+          heroImage:
+            label: Imagen de fondo
+            type: files
+            max: 1
+            query: page.images
+            uploads:
+              template: image
+
+  # ────────────────────────────────  INTRO  ────────────────────────────────
+  intro:
+    label: Quiénes somos
+    icon: users
+    fields:
+      introEyebrow:
+        label: Antetítulo
+        type: text
+        placeholder: Quiénes somos
+      introTitle:
+        label: Título
+        type: text
+      introText:
+        label: Texto
+        type: textarea
+
+  # ─────────────────────────────  EXPERIENCIAS  ─────────────────────────────
+  experiencias:
+    label: Experiencias
+    icon: hiking
+    fields:
+      experienciasTitle:
+        label: Título de la sección
+        type: text
+        placeholder: Elige tu ruta
+      experiencias:
+        label: Experiencias a mostrar en home
+        type: pages
+        help: Elige y ordena las experiencias que aparecen en el home. Si lo dejas vacío, se muestran todas.
+        query: site.find("experiencias").children.listed
+        image:
+          query: page.cover.toFile.crop(200,200)
+
+  # ────────────────────────────────  GALERÍA  ────────────────────────────────
+  galeria:
+    label: Galería
+    icon: image
+    fields:
+      galeriaTitle:
+        label: Título
+        type: text
+        placeholder: Galería
+      galeria:
+        label: Imágenes
+        type: files
+        query: page.images
+        uploads:
+          template: image
+
+  # ─────────────────────────────  TESTIMONIOS  ─────────────────────────────
+  testimonios:
+    label: Testimonios
+    icon: quote
+    fields:
+      testimoniosTitle:
+        label: Título
+        type: text
+        placeholder: Voces de la tribu AVTMX
+      testimonios:
+        label: Testimonios
+        type: structure
+        fields:
+          quote:
+            label: Cita
+            type: textarea
+            size: small
+          author:
+            label: Autor
+            type: text
+
+  # ─────────────────────────────  DISTINCIONES  ─────────────────────────────
+  distinciones:
+    label: Distinciones
+    icon: medal
+    fields:
+      distincionesTitle:
+        label: Título
+        type: text
+        placeholder: Distinciones
+      distinciones:
+        label: Distinciones
+        type: structure
+        fields:
+          name:
+            label: Nombre
+            type: text
+          description:
+            label: Descripción
+            type: text
+          logo:
+            label: Logo / sello
+            type: files
+            max: 1
+            query: page.images
+
+  # ────────────────────────────────  SOCIOS  ────────────────────────────────
+  socios:
+    label: Socios comerciales
+    icon: users
+    fields:
+      sociosTitle:
+        label: Título de la sección
+        type: text
+        placeholder: Socios comerciales
+      socios:
+        label: Socios
+        type: structure
+        fields:
+          name:
+            label: Nombre
+            type: text
+          logo:
+            label: Logo
+            type: files
+            max: 1
+            query: page.images
+            uploads:
+              template: image
+          url:
+            label: Enlace (opcional)
+            type: url
+
+  # ─────────────────────────────────  SEO  ─────────────────────────────────
+  seo:
+    label: SEO
+    icon: search
+    fields:
+      seoTitle:
+        label: Título SEO
+        type: text
+      seoDescription:
+        label: Meta descripción
+        type: textarea
+        size: small
+        maxlength: 160
+      seoImage:
+        label: Imagen para compartir (Open Graph)
+        type: files
+        max: 1
+        query: page.images
+        help: Recomendado 1200×630 px. Si se deja vacío se usa la portada/hero o la imagen por defecto del sitio.
+        uploads:
+          template: image

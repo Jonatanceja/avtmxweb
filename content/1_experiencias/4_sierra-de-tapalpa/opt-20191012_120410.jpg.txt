@@ -1,0 +1,5 @@
+Uuid: mlefwpc26jnhoirt
+
+----
+
+Template: image

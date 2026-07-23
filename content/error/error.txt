@@ -1,0 +1,33 @@
+Title: Página no encontrada
+
+----
+
+Codigo: 404
+
+----
+
+Heading: Te saliste del sendero
+
+----
+
+Text: La página que buscas no existe o cambió de ruta. Regresa al inicio o explora nuestras experiencias.
+
+----
+
+Primarylabel: Volver al inicio
+
+----
+
+Secondarylabel: Ver experiencias
+
+----
+
+Seotitle: Página no encontrada (404)
+
+----
+
+Seodescription:
+
+----
+
+Uuid: idmFkmveblLksMfm

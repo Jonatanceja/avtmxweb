@@ -1,0 +1,50 @@
+title: Error 404
+options:
+  changeSlug: false
+  changeStatus: false
+  delete: false
+
+tabs:
+  # ──────────────────────────────  CONTENIDO  ──────────────────────────────
+  contenido:
+    label: Contenido
+    icon: alert
+    fields:
+      codigo:
+        label: Código
+        type: text
+        width: 1/3
+        placeholder: '404'
+      heading:
+        label: Título
+        type: text
+        width: 2/3
+        placeholder: Te saliste del sendero
+      text:
+        label: Texto
+        type: textarea
+        size: small
+      primaryLabel:
+        label: Botón principal (→ Inicio)
+        type: text
+        width: 1/2
+        placeholder: Volver al inicio
+      secondaryLabel:
+        label: Botón secundario (→ Experiencias)
+        type: text
+        width: 1/2
+        placeholder: Ver experiencias
+
+  # ─────────────────────────────────  SEO  ─────────────────────────────────
+  seo:
+    label: SEO
+    icon: search
+    fields:
+      seoTitle:
+        label: Título SEO
+        type: text
+      seoDescription:
+        label: Meta descripción
+        type: textarea
+        size: small
+        maxlength: 160

@@ -1,0 +1,5 @@
+Uuid: vc9ztr1qmd74k32e
+
+----
+
+Template: image

@@ -1,0 +1,5 @@
+Uuid: fkt58ti7d53zkdmv
+
+----
+
+Template: image

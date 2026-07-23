@@ -1,0 +1,110 @@
+title: Experiencia
+
+tabs:
+  # ────────────────────────────────  HERO  ────────────────────────────────
+  hero:
+    label: Hero
+    icon: bolt
+    columns:
+      main:
+        width: 2/3
+        fields:
+          actividad:
+            label: Actividad (badge)
+            type: text
+            placeholder: Senderismo
+          subtitulo:
+            label: Subtítulo
+            type: text
+            placeholder: Trekking Multidía + Experiencias Bioculturales
+          resumen:
+            label: Resumen (tarjeta en home)
+            type: textarea
+            size: small
+            maxlength: 160
+            help: Texto corto que se muestra en la tarjeta de la experiencia.
+      sidebar:
+        width: 1/3
+        fields:
+          cover:
+            label: Portada (tarjeta)
+            type: files
+            max: 1
+            query: page.images
+            uploads:
+              template: image
+          heroImage:
+            label: Imagen de fondo (hero)
+            type: files
+            max: 1
+            query: page.images
+            uploads:
+              template: image
+
+  # ─────────────────────────────  INTRODUCCIÓN  ─────────────────────────────
+  intro:
+    label: Introducción
+    icon: text
+    fields:
+      intro:
+        label: Introducción
+        type: textarea
+        size: large
+
+  # ────────────────────────────────  DETALLE  ────────────────────────────────
+  detalle:
+    label: Detalle
+    icon: list-bullet
+    fields:
+      incluye:
+        label: Qué incluye
+        type: textarea
+      recorrido:
+        label: Recorrido
+        type: textarea
+      ficha:
+        label: Ficha técnica
+        type: structure
+        fields:
+          label:
+            label: Concepto
+            type: text
+            width: 1/2
+          value:
+            label: Valor
+            type: text
+            width: 1/2
+
+  # ────────────────────────────────  GALERÍA  ────────────────────────────────
+  galeria:
+    label: Galería
+    icon: image
+    fields:
+      galeria:
+        label: Imágenes
+        type: files
+        query: page.images
+        uploads:
+          template: image
+
+  # ─────────────────────────────────  SEO  ─────────────────────────────────
+  seo:
+    label: SEO
+    icon: search
+    fields:
+      seoTitle:
+        label: Título SEO
+        type: text
+      seoDescription:
+        label: Meta descripción
+        type: textarea
+        size: small
+        maxlength: 160
+      seoImage:
+        label: Imagen para compartir (Open Graph)
+        type: files
+        max: 1
+        query: page.images
+        help: Recomendado 1200×630 px. Si se deja vacío se usa la portada/hero de la experiencia.
+        uploads:
+          template: image

@@ -1,0 +1,5 @@
+Uuid: id31fyjhhrc0cftk
+
+----
+
+Template: image

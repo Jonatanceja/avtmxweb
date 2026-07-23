@@ -1,0 +1,119 @@
+Title: Sierra de Tapalpa
+
+----
+
+Actividad: La Basta Sierra de Tapalpa
+
+----
+
+Subtitulo: La Basta Sierra de Tapalpa
+
+----
+
+Resumen: La Sierra de Tapalpa es una majestuosa meseta montañosa ubicada en la región Sur de Jalisco que incluye la región Lagunas.
+
+----
+
+Cover: - file://1obbqhlil5jq9ttd
+
+----
+
+Heroimage: - file://fxmmjkdlku7fzft7
+
+----
+
+Intro:
+
+La Sierra de Tapalpa es una majestuosa meseta montañosa ubicada en la región Sur de Jalisco que incluye la región Lagunas.
+Con una altitud promedio que supera los 2,000 metros sobre el nivel del mar, esta serranía se caracteriza por sus densos bosques de pino, encino y oyamel, sus formaciones rocosas colosales y un clima templado-frío que contrasta con el calor de los valles circundantes.
+
+Más allá de ser un destino de descanso de fin de semana, la sierra es un corredor biocultural y turístico interconectado por distintos municipios que integran y aportan su identidad crean una zona llena de actividades para todos.
+
+----
+
+Incluye: Actividades de Senderismo, Recolección de Hongos, Cañonismo, Campismo, Cocina Ancestral, Turismo Rural y Comunitario, Ciclismo de Montaña, Descanso en municipios como Tapalpa, Atemajac de Brizuela, Amacueca, Ferrería de Tula, Chiquilistlán, Sayula y San Gabriel.
+
+----
+
+Recorrido:
+
+Senderismo: Amacueca, Ferrería de Tula, Atemajac de Brizuela, Tapalpa.
+Cañonismo: Chiquilistlán.
+Turismo Rural y Comunitario: Juanacatlán, Amacueca.
+Recorridos Bioculturales: Café, Pitaya, Cajeta, Cuchillos, Vino Mezcal, Equipales.
+
+----
+
+Ficha:
+
+- 
+  label: Municipioa
+  value: >
+    Tapalpa, Sayula, Amacueca, Ferrería de
+    Tula, Atemajac de Brizuela,
+    Chiquilistlán, Zacoalco de Torres.
+- 
+  label: Distancia de ruta
+  value: Variable
+- 
+  label: Nivel técnico
+  value: 2 de 5
+- 
+  label: Esfuerzo percibido
+  value: 2.5 de 5
+- 
+  label: Desnivel acumulado
+  value: Variable
+- 
+  label: Tiempo del recorrido Completo
+  value: Desde 4 horas
+- 
+  label: Precio
+  value: Desde $1,200
+- 
+  label: Duración
+  value: 1 o varios días
+- 
+  label: Complementos
+  value: Segmento Biocultural
+
+----
+
+Galeria:
+
+- file://fxmmjkdlku7fzft7
+- file://mlefwpc26jnhoirt
+- file://wr2bdwja8mbab62e
+- file://amram8kjslgrqfha
+- file://1obbqhlil5jq9ttd
+- file://pj1gxz3dgkda4idu
+- file://rkitdrr6o4avllc5
+- file://gjhcb8quuk9nbw4o
+- file://niugolotbocctpnk
+- file://gvwiqpxg3jfpi9lx
+- file://hs99jxswhngq84fi
+- file://clzmqo29vwgdbtif
+- file://fvlw0ccc4zywslzy
+- file://uf3ejfab7qcqabpe
+- file://kqlwdvc3xzqo9n0t
+- file://mlkf14tinftgb9at
+- file://yjsnxcewvjagbyo2
+- file://wswvxggsqieqosij
+- file://d8gmgyfd4krlz7ay
+- file://vc9ztr1qmd74k32e
+
+----
+
+Seotitle: Actividades de Senderismo, Recolección de Hongos, Cañonismo, Campismo, Cocina Ancestral, Turismo Rural y Comunitario, Ciclismo de Montaña
+
+----
+
+Seodescription: La Sierra de Tapalpa es una majestuosa meseta montañosa ubicada en la región Sur de Jalisco que incluye la región Lagunas.
+
+----
+
+Seoimage: - file://ykxxmyptmanjjstv
+
+----
+
+Uuid: avtmxexp05tapalpa01

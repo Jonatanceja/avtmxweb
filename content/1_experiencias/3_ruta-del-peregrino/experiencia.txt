@@ -1,0 +1,118 @@
+Title: Ruta del Peregrino
+
+----
+
+Actividad: Senderismo Multidía - Ruta Arquitectónica y/o Ruta Contemplativa, de Meditación
+
+----
+
+Subtitulo: Senderismo Multidía - Ruta Arquitectónica y/o Ruta Contemplativa, de Meditación
+
+----
+
+Resumen: La Ruta del Peregrino en Jalisco es una de las manifestaciones de fe, cultura y turismo de naturaleza más importantes de México.
+
+----
+
+Cover: - file://ayifclg0jla4cifh
+
+----
+
+Heroimage: - file://fevylgrl4dixulmg
+
+----
+
+Intro:
+
+La Ruta del Peregrino en Jalisco es una de las manifestaciones de fe, cultura y turismo de naturaleza más importantes de México.
+Con más de 200 años de tradición, este trayecto es recorrido anualmente por alrededor de 3 millones de personas, especialmente durante el mes de marzo (fiesta de San José) y la Semana Santa.
+Así como los días mas importantes del año en tema religioso: 12 de Diciembre, 02 de febrero y 10 de Mayo.
+
+----
+
+Incluye:
+
+La ruta va por brechas y veredas rurales históricas. La ruta no es un camino plano; exige un esfuerzo físico considerable debido a su geografía montañosa y sinuosa.
+A lo largo del trayecto se experimentan ascensos pronunciados y algunos un poco más inclinados—como el famoso Espinazo del Diablo— rodeados de bosques de pino y encino.
+En AVTMX organizamos la ruta en cualquier época del año, nosotros montamos la logística para que tú solo te enfoques en disfrutar del camino. Nuestra experiencia inlcuye: Traslado redondo y apoyo vehícular en varios puntos de la ruta. Apoyo y radiocomunicación con autoridades de los distintos municipios. Noches de hospedaje en hoteles. Alimentos en las distintas fondas de los pueblos y municipios visitados, abasto en disintos puntos de la ruta. Guías expertos en la zona. Explicación de las distintas estructuras arquitectónicas que prevalecen sobre la ruta: Albergues, Miradores, Ermitas.
+
+----
+
+Recorrido:
+
+Recorrido de Senderismo "de Punto a Punto" transitando veredas ancestrales llenas de historias.
+Durante la ruta hacemos paradas en las distintas estructuras arquitectónicas para hablar sobre ellas y explicar su forma, estrucura, imágen y escencia.
+
+Pueden ser 1, 2 o 3 días de Actividad.
+
+----
+
+Ficha:
+
+- 
+  label: Municipio
+  value: >
+    Ameca, Guachinango, Mixtlán,
+    Atenguillo, Mascota, Talpa de Allende.
+- 
+  label: Distancia "Camino del Peregrino"
+  value: 'Variable, promedio 85 km. '
+- 
+  label: Nivel técnico
+  value: 2 de 5
+- 
+  label: Esfuerzo percibido
+  value: 4 de 5 (Ruta completa)
+- 
+  label: Desnivel acumulado
+  value: 'D+ 2,000,  D- 1,700'
+- 
+  label: Tiempo del recorrido Completo
+  value: >
+    Variable dependiendo de la segmentación
+    del recorrido
+- 
+  label: Precio
+  value: Desde $5,000
+- 
+  label: Duración
+  value: 1, 2 o 3 días.
+- 
+  label: Complementos
+  value: >
+    Cata de Raicilla, Experiencias Hongos
+    Gastronómicos, Fotografía de
+    Naturaleza.
+
+----
+
+Galeria:
+
+- file://7b9lnu9cuxquicdl
+- file://3hd0u5gzoqwcg4fm
+- file://fevylgrl4dixulmg
+- file://ayifclg0jla4cifh
+- file://n3tr23tsxpacx1mq
+- file://kollpq6vvbsfoupw
+- file://hapwfgunp7opo31x
+- file://xjq5zrou5vcmgqog
+- file://ekkeqrpgkwrjtajl
+- file://kyqjtjusncx93ky8
+- file://ejyeaazyagtfp73x
+- file://tu9s5sdtslqpemaq
+
+----
+
+Seotitle: La Ruta del Peregrino en Jalisco es una de las manifestaciones de fe, cultura y turismo de naturaleza más importantes de México.
+
+----
+
+Seodescription: Con más de 200 años de tradición, este trayecto es recorrido anualmente por alrededor de 3 millones de personas durante el mes de marzo y la Semana Santa.
+
+----
+
+Seoimage: - file://1cbvqjxf92flx8qc
+
+----
+
+Uuid: avtmxexp03peregrino

@@ -1,0 +1,112 @@
+Title: Camino Zapopan
+
+----
+
+Actividad: Senderismo Multidía
+
+----
+
+Subtitulo: Senderismo Multidía
+
+----
+
+Resumen: Excursión de senderismo, cabalgata o ciclismo de Montaña de 1, 2 o 3 días por veredas rurales, caminos reales y uno que otro sendero.
+
+----
+
+Cover: - file://www8v3nqi9w9xfxq
+
+----
+
+Heroimage: - file://www8v3nqi9w9xfxq
+
+----
+
+Intro:
+
+Zapopan cuenta con una gran diversidad de áreas naturales.
+Este camino comunitario que une San Cristobal de la Barranca con Zapopan por antiguos caminos reales que venían desde Zacatecas es una oportunidad de recorrer gran parte del territorio con vistas espectaculares a la Barranca Grande del Río Santiago y uniendo pequeñas comunidades y localidades durante nuestro andar.
+
+----
+
+Incluye:
+
+Excursión de senderismo, cabalgata o ciclismo de Montaña de 1, 2 o 3 días por veredas rurales, caminos reales y uno que otro sendero. La ruta oficialmente consta de 65 kilómetros que pueden ser seccionadoso recortado de acuerdo a nuestra experiencia en armado de rutas, y organización y guíado de grupos privados; y a solicitud del grupo solicitante.
+A la excursión se le pueden agregar elementos propios de la zona como la actividad de "Cañonismo" "Avistamiento de Aves" "Campismo" por mencionar algunas.
+
+----
+
+Recorrido:
+
+Recorrido de Senderismo, Ciclismo de Montaña o Cabalgata "de Punto a Punto" cruzando Bosques de Roble y Encino uniendo varias comunidades en un solo trayecto. 
+Pueden ser 1, 2 o 3 días de Actividad.
+
+----
+
+Ficha:
+
+- 
+  label: Municipio
+  value: Zapopan, Jalisco
+- 
+  label: Distancia "Camino a Zapopán"
+  value: >
+    65 Kilómetros totales divisibles en 3 o
+    4 segmentos.
+- 
+  label: Nivel técnico
+  value: 1.5 de 5
+- 
+  label: Esfuerzo percibido
+  value: 4 de 5 (Ruta completa)
+- 
+  label: Desnivel Acumulado
+  value: 'D+ 2,050,  D- 1,689			'
+- 
+  label: Tiempo del recorrido Completo
+  value: >
+    Variable dependiendo de la segmentación
+    del recorrido
+- 
+  label: Precio
+  value: Desde $900
+- 
+  label: Duración
+  value: 1, 2 o 3 días.
+- 
+  label: Complementos
+  value: >
+    Avistamiento de Aves, Fotografía de
+    Naturaleza, Cañonismo.
+
+----
+
+Galeria:
+
+- file://ggbeyx9e35vtgwlk
+- file://www8v3nqi9w9xfxq
+- file://5bwbfb3fuhwzmgnv
+- file://qhevgu7hsis7whqh
+- file://g3lexhbgqtgb4jnz
+- file://hc0fytoxxx6iuwx4
+- file://wwi1k7qxuk9ou6ef
+- file://wuktdcjzfagjn0nb
+- file://dmzacztyzteefnuu
+- file://qshhbyws5jzen4h4
+- file://shwvvgqwqbrfuslu
+
+----
+
+Seotitle: Excursión de senderismo, cabalgata o ciclismo de Montaña de 1, 2 o 3 días por veredas rurales, caminos reales y uno que otro sendero.
+
+----
+
+Seodescription: Recorrido de Senderismo, Ciclismo de Montaña o Cabalgata de "Punto a Punto" cruzando Bosques de Roble y Encino uniendo varias comunidades en un solo trayecto.
+
+----
+
+Seoimage: - file://iit3mki1jqeoqqpa
+
+----
+
+Uuid: avtmxexp02caminozap
